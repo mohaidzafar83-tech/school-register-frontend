@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>School Register</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🏫 School Register</h1>
+
+  <!-- Login Section -->
+  <div id="login">
+    <h2>Login</h2>
+    <select id="role">
+      <option value="admin">Admin</option>
+      <option value="teacher">Teacher</option>
+      <option value="student">Student</option>
+    </select>
+    <button onclick="login()">Login</button>
+  </div>
+
+  <!-- Dashboard -->
+  <div id="dashboard" style="display:none;">
+    <h2 id="welcome"></h2>
+
+    <!-- Admin Panel -->
+    <div id="adminPanel" class="panel">
+      <h3>Manage Students</h3>
+      <input id="studentName" placeholder="Student Name">
+      <button onclick="addStudent()">Add Student</button>
+      <ul id="studentList"></ul>
+    </div>
+
+    <!-- Teacher Panel -->
+    <div id="teacherPanel" class="panel">
+      <h3>Take Attendance</h3>
+      <button onclick="markAttendance()">Mark All Present</button>
+      <pre id="attendanceLog"></pre>
+    </div>
+
+    <!-- Student Panel -->
+    <div id="studentPanel" class="panel">
+      <h3>My Info</h3>
+      <pre id="studentInfo"></pre>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
